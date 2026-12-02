@@ -175,9 +175,11 @@ label {
 }
 
 /* input boxes */
-input {
+.name, .email, .phone{
     padding: .5em;  
-    font-family: "Atkinson Hyperlegible";  
+    font-family: "Atkinson Hyperlegible";
+    box-sizing: border-box;
+    width: 100%;
 }
 
 select {
@@ -200,12 +202,18 @@ input:focus, textarea:focus {
 }
 
 textarea {
-    resize: vertical;
-    max-height: 15em;
+    resize: none;
+    width: 100%;
+    box-sizing: border-box;
+    height: 15em;
+}
+
+.h-captcha {
+    margin: 1em 0;
 }
 
 /* submit box */
-button[type="submit"] {
+fieldset button[type="submit"] {
     padding: 1em;
     background-color: #E9EB70;
     border: none;
@@ -294,6 +302,7 @@ footer {
         gap: 1em;
     }
 
+    /* form */
     fieldset {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
@@ -303,6 +312,10 @@ footer {
     legend {
         grid-column: span 2;
     }
+    
+    .form-group-message {
+        grid-column: span 2;
+    }
 
     .form-group
     {
@@ -310,6 +323,10 @@ footer {
         flex-direction: column;
         gap: 0.4rem;
       }
+
+    .h-captcha {
+        grid-column: span 2;
+    }
 }
 
 /* ---------------------------------------- */
@@ -319,7 +336,6 @@ footer {
         display: grid;
         grid-template-columns: 1fr 1fr 1fr; 
         gap: 0.4px;
-        
     }
 
     hr {
