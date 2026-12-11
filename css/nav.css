@@ -28,7 +28,7 @@ main {
     flex-direction: column;
     font-size: 1.5rem;
     margin-bottom: 1.5rem;
-    padding: .3rem;
+    padding: .1rem;
 }
 
 .navbar-links {
@@ -46,7 +46,7 @@ main {
 
 /* logo */
 .logo img {
-    height: 4vw;
+    height: 14vw;
 }
 
 .logo h1 {
@@ -89,7 +89,7 @@ such that no text wraps
     .navbar {
         display: flex;
         flex-direction: row;
-        justify-content: space-between;
+        justify-content: space-between;        
     }
 
     .navbar-links ul {
