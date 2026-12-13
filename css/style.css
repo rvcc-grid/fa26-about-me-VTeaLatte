@@ -247,6 +247,16 @@ header {
     padding: 20px;
 }
 
+.intro {
+    background-color: #E9EB70;
+    color: #9e4488;
+    font-size: 1.3em;
+    box-shadow: 10px 10px 0px rgba(0,0,0,0.3);
+    max-width: max-content;
+    padding: 0.5em;
+    margin: 1em auto;
+}
+
 #hero img {
     max-width: 100%;
 }
@@ -269,6 +279,8 @@ header {
     display: flex;
     flex-direction: column;
     align-items: center; 
+    max-width: 30em;
+    margin: 0 auto;
     }
 
 /* ---------------------------------------- */
@@ -276,13 +288,14 @@ header {
 #gallery img {
     max-width: 100%;
     display: block;
-    margin: 0 auto;
     border: 3px solid #ebc5cd;
     border-radius: 2rem;
 }
 
 #gallery {
     padding-bottom: 50px;
+    max-width: 100em;
+    margin: 0 auto;
 }
 
 figcaption {
@@ -359,7 +372,7 @@ label {
 }
 
 /* input boxes */
-.name, .email, .phone{
+.name, .email, .phone, .phone-type{
     padding: .5em;  
     font-family: "Atkinson Hyperlegible";
     box-sizing: border-box;
@@ -405,6 +418,7 @@ fieldset button[type="submit"] {
     font-family: "Atkinson Hyperlegible";
     color: #291523;
     font-size: .9em;
+    cursor: pointer;
 }
 
 button:focus {
@@ -457,6 +471,13 @@ footer {
     text-align: center;
     padding: 20px;
     color: #ebc5cd;
+}
+
+footer img {
+    display: block;
+    margin: 0.5em auto;
+    height: 3em;
+    cursor: pointer;
 }
 
 /* ---------------------------------------- */

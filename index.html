@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>About Me</title>
 
+    <link rel="icon" href="img/Artboard 1.svg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400;1,700&family=Figtree:ital,wght@0,300..900;1,300..900&display=swap" rel="stylesheet">
@@ -56,10 +57,14 @@
     <main>
         <!-- Hero Section-->       
         <section id="hero">
+            <div>
+                <p class="intro">Hi, Nice To Meet You!</p>
+                <p>I'm...</p>
+            </div>
             <img src="img/helena-face.png" alt="A picture of me. I have long black hair and dark brown eyes.">
             <div>
-                <p> Helena Budiharto</p>
-                <p> Jakarta, Indonesia</p>
+                <p>Helena Budiharto</p>
+                <p>From Jakarta, Indonesia</p>
             </div>
         </section>
 
@@ -67,22 +72,21 @@
         <!-- Bio Section-->
         <section id="bio">
              <div>
-                <p>I want to be...</p>
-                <p>An artist? Web developer? Or something else?</p>
-                <p>Still figuring things out, but,</p>
-                <p>I hope to learn a lot this class!</p>
+                <p>I'm an international student currently studying information technology who is interested in becoming a web developer in the future, but is also open to new avenues.</p>
+                <p>I actually came from a design background, attending a vocational high school back in Indonesia. My hope is that that experience will serve me well in my career.</p>
+                <p>Though I'm still figuring things out, I hope to learn a lot from class!</p>
              </div>
         </section>
 
 <!-- ------------------------------------ -->
         <!-- Hobby List Section -->
         <section id="hobby">
-            <h2>My Hobbies!</h2>
+            <h2>Did you know?</h2>
                 <ul>
-                    <li>Drawing/sketching</li>
-                    <li>Animating</li>
-                    <li>Reading web comics</li>
-                    <li>Crocheting</li>
+                    <li>I love to draw and recently started sketching my surroundings on the go, practicing composition and shape building along the way.</li>
+                    <li>I have a pen tablet and practice 2D animation in my free time.</li>
+                    <li>I've loved reading web comics since I was little and still do to this day. In fact, I've made one of my own!</li>
+                    <li>Though busy with school, I started crocheting because I wanted a calming but productive activity to do at home.</li>
                 </ul>
         </section> 
 
@@ -110,7 +114,7 @@
 <!-- ------------------------------------ -->
         <!-- Article section -->
         <article id="lit">
-            <h2>Excerpt from Alice in Wonderland</h2>
+            <h2>CSS Animation</h2>
                 <div>
                     <p>So she was considering in her own mind (as well as she could, for the hot day made her feel very sleepy and stupid), whether the pleasure of making a daisy-chain would be worth the trouble of getting up and picking the daisies, when suddenly a White Rabbit with pink eyes ran close by her.</p>
                     <p>The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down, so suddenly that Alice had not a moment to think about stopping herself before she found herself falling down a very deep well. Either the well was very deep, or she fell very slowly, for she had plenty of time as she went down to look about her and to wonder what was going to happen next.</p>
@@ -152,7 +156,11 @@
                     <div class="form-group-phone">
                         <label for="phone">Phone</label>
                          <input class="phone" type="tel" name="phone">
-                        <select name="phone_type">
+                    </div>
+
+                    <div>
+                        <label for="phone-type">Phone Type</label>
+                        <select class="phone-type" name="phone_type">
                             <option value="">Select a type</option>
                             <option value="mobile">Mobile</option>
                             <option value="home">Home</option>
@@ -191,6 +199,9 @@
     <!-- Footer -->
     <footer>
         © 2026 - Helena Budiharto
+        <a href="https://github.com/VTeaLatte">
+            <img src="img/github-logo.png" alt="Github logo in white."> 
+        </a>
     </footer>
     
 </body>
