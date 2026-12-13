@@ -29,6 +29,7 @@ main {
     font-size: 1.5rem;
     margin-bottom: 1.5rem;
     padding: .1rem;
+    z-index: 99;
 }
 
 .navbar-links {
@@ -39,17 +40,18 @@ main {
     padding: 0px;
 }
 
-.logo {
-    display: flex;
+/* logo */
+.logo a {
+    text-decoration: none;
+    display: inline-flex;
     align-items: center;
 }
 
-/* logo */
 .logo img {
-    height: 14vw;
+    height: 3em;
 }
 
-.logo h1 {
+h1 {
     font-size: 1.2em;
 }
 
@@ -58,6 +60,9 @@ main {
     list-style: none;
     display: block;
     padding: 0.5em 0;
+    position: absolute;
+    top: 0;
+    right: 0;
 }
 
 /*  
@@ -80,6 +85,49 @@ main {
     transition: .2s ease-in;
 }
 
+/* hamburger menu */
+.burger-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: max-content;
+    position: absolute;
+    top: 0.5em;
+    right: 0.5em;
+    z-index: 2;
+    cursor: pointer;
+}
+
+.burger-menu::before, .burger-menu::after, .burger-menu input {
+    content: "";
+    width: 50px;
+    height: 8px;
+    border-radius: 999px;
+    background-color: #9e4488;
+    transform-origin: left center;
+}
+
+.burger-menu input {
+    appearance: none;
+    margin: 0;
+    padding: 0;
+    outline: none;
+    box-shadow: none;
+}
+
+.burger-menu input:checked {
+    display: none;
+}
+
+.burger-menu:has(input:checked)::before {
+    rotate: 45deg;
+    display: flex;
+    align-items: center;
+}
+
+.burger-menu:has(input:checked)::after {
+    rotate: -45deg;
+}
 /* 
 media query for non-mobile nav bar
 min-width set to width of nav elements 
@@ -92,14 +140,23 @@ such that no text wraps
         justify-content: space-between;        
     }
 
+    .logo a {
+        display: inline-flex;
+        align-items: center;
+    }
+
     .navbar-links ul {
         display: flex;
         flex-direction: row;
         font-size: 1.2rem;
     }
 
+    .navbar-links li {
+        position: unset;
+    }
+
     header {
-        position: sticky;
+        position: fixed;
         top: 0;
     }
 }

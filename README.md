@@ -1,3 +1,40 @@
 # README
+## Helena Budiharto - About Me Project
+This is the final project in the IDMX-255-98V Web Development I of RVCC student Helena Budiharto. This website focuses to demonstrate current capabilities in CSS and HTML.
+🔗 **Live Site**: [Helena's About Me](https://rvcc-grid.github.io/fa26-about-me-VTeaLatte/)
+
+## Preview 
+PATH TO WEBSITE SCREENSHOT HERE
+
+## Color Scheme
+![Color Swatches](./img/swatch.png)
+
+**Hex Codes**:
+- #9e4488
+- #E9EB70
+- #291523
+- #ebc5cd
+- #ffffff
 
 
+## Features
+- **CSS Animation**: Welcome page animation made purely with CSS, utilizing pseudoelements and CSS animation properties.
+- **Responsive Design**: Optimized view for desktop, tablets, and mobile screens.
+- **Contact Form**: Direct email messaging form box fully equipped with a Captcha.
+
+## Project Structure
+- 🦸 **Hero**: First to use image tag and simple header and paragraph text.
+- 🖌️ **Hobbies**: Showcases use of the html list tag.
+- 🖼️ **Gallery**: Recently made artwork.
+- 📖 **Blog**: Showcases use of a pseudoclass element.
+- 📽️ **Video**: Uses an embedded iframe.
+- 📞 **Contact**: Use of a fieldset tag and different input tags.
+
+## Sources and External APIs
+- **RVCC IDMX-255**: Professor Caruso and Teeters' tutorial videos and guidance.
+- **Coding2GO**: Concise but helpful Youtube videos on various CSS topics.
+- **Github**: Avenue for website deployment.
+- **Web3forms**: 3rd party API contact service used in contact form and directly sends messages to email. 
+
+## License 
+This project is open source and available under the [MIT License](LICENSE). The code is free for anyone to take inspiration from, with the exception of the personal content and images.
