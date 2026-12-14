@@ -25,7 +25,7 @@ body {
 
 /* LOAD ANIMATION */
 /* Load logo */
-/* .bg-logo {
+.bg-logo {
     position: fixed;
     top: 50%;
     bottom: 50%;
@@ -41,7 +41,7 @@ body {
     content: '';
     height: 100vh;
     width: 100%;
-    background-color: #fff;
+    background-color: #9e4488;
     position: fixed;
     left: 0;
     z-index: 99999;
@@ -50,21 +50,21 @@ body {
     animation-duration: 1.9s;
     animation-fill-mode: forwards;
     pointer-events: none;
-} */
+} 
 
 /* Load boxes */
-/* .bg-base::after {
+.bg-base::after {
     content: '';
     height: 100vh;
     width: 100%;
-    background-color: #000;
+    background-color: #9e4488;
     position: fixed;
     left: 0;
     z-index: 999;
 
     animation-name: disappear;
     animation-duration: 0.5s;
-    animation-delay: 0.9s;
+    animation-delay: 1.2s;
     animation-fill-mode: forwards;
     pointer-events: none;
 }
@@ -73,7 +73,7 @@ body {
     content: '';
     height: 50vh;
     width: 33.3333%;
-    background-color: #068a7b;
+    background-color: #E9EB70;
     position: fixed;
     left: 0;
     top: -999px;
@@ -108,7 +108,7 @@ body {
     content: '';
     height: 50vh;
     width: 33.333%;
-    background-color: #000;
+    background-color: #E9EB70;
     position: fixed;
     right: 0;
     top: -999px;
@@ -125,7 +125,7 @@ body {
     content: '';
     height: 50vh;
     width: 33.333%;
-    background-color: #fff;
+    background-color: #ebc5cd;
     position: fixed;
     left: 0;
     bottom: -999px;
@@ -142,7 +142,7 @@ body {
     content: '';
     height: 50vh;
     width: 33.333%;
-    background-color: #000;
+    background-color: #E9EB70;
     position: fixed;
     left: 33.333vw;
     bottom: -999px;
@@ -160,7 +160,7 @@ body {
     content: '';
     height: 50vh;
     width: 33.333%;
-    background-color: #e83161;
+    background-color: #ebc5cd;
     position: fixed;
     right: 0;
     bottom: -999px;
@@ -171,7 +171,7 @@ body {
     animation-delay: 0.88s;
     animation-timing-function: ease-out;
     animation-fill-mode: forwards;
-} */
+}
 
 /* Load box animations */
 @keyframes slide-up {
