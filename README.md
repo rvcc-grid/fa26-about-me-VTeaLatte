@@ -7,8 +7,8 @@ This is the final project in the IDMX-255-98V Web Development I of RVCC student 
 ### My Logo: 
 <img src="img/helena-logo-purple.png" alt="Helena's logo." height="200">
 
-### The Website: 
-PATH TO WEBSITE SCREENSHOT HERE
+### Website Preview: 
+![Helena's website preview.](./img/website-preview.png)
 
 ## 📲 Features
 - **CSS Animation**: Welcome page animation made purely with CSS, utilizing pseudoelements and CSS animation properties.
@@ -35,7 +35,7 @@ PATH TO WEBSITE SCREENSHOT HERE
 
 ## 💻 Sources and External APIs
 - **RVCC IDMX-255**: Professor Caruso and Teeters' tutorial videos and guidance.
-- **Coding2GO**: Concise and helpful Youtube videos on various CSS topics.
+- **Coding2GO**: Concise and helpful Youtube videos on various CSS topics. The ones used for the blog are his videos on pseudoelements, the position property, and CSS animation.
 - **Angela Design**: Help on making a responsive hamburger menu.
 - **Github**: Avenue for website deployment.
 - **Web3forms**: 3rd party API contact service used in contact form and directly sends messages to email. 
