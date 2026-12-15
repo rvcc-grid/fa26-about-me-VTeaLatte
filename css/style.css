@@ -24,7 +24,6 @@ body {
     font-size: 20px;
     color: #fff;
     text-align: center;
-    position: relative;
 }
 
 /* LOAD ANIMATION */
@@ -312,14 +311,39 @@ figcaption {
 }
 
 #lit div {
-    max-width: 50rem;
+    max-width: 60rem;
     margin: 0 auto;
 }
 
-#lit div p:nth-child(3n+1)::first-letter {
+#lit img {
+    max-width: 100%;
+    width: 20em;
+}
+
+#lit div p:nth-child(1)::first-letter {
     color: #ebc5cd;
     float: left;
     font-size: 5rem;
+    font-weight: 900;
+    padding: .25rem;
+    line-height: 0.65;
+    margin: 0.1em 0.1em 0.1rem;
+}
+
+#lit .num-list {
+    color: #ebc5cd;
+    float: left;
+    font-size: 3rem;
+    font-weight: 900;
+    padding: .25rem;
+    line-height: 0.65;
+    margin: 0.1em 0.1em 0.1rem;
+}
+
+#lit .num-list-3 {
+    color: #ebc5cd;
+    float: none;
+    font-size: 3rem;
     font-weight: 900;
     padding: .25rem;
     line-height: 0.65;
@@ -507,12 +531,6 @@ footer img {
         justify-content: center;
         align-items: center;
         font-size: 1.8rem;
-    }
-
-    #lit div {
-        display: flex;
-        columns: 2rem;
-        gap: 1em;
     }
 
     /* form */

@@ -163,4 +163,13 @@ such that no text wraps
         position: fixed;
         top: 0;
     }
+
+    /* hamburger menu off */
+    .nav-toggle {
+        display: none;
+    }
+
+    .navbar-links {
+        display: block;
+    }
 }
