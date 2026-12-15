@@ -22,6 +22,10 @@ main {
 
 /* ----------------------------- */
 /* navbar */
+header {
+    background-color: transparent;
+}
+
 .navbar {
     background-color: #E9EB70;
     color: #9e4488;
@@ -31,10 +35,12 @@ main {
     margin-bottom: 1.5rem;
     padding: .1rem;
     z-index: 99;
+    width: 100vw;
 }
 
 .navbar-links {
     display: block;
+    margin: 10px 10px;
 }
 
 .navbar-links ul {
@@ -47,6 +53,8 @@ main {
     text-decoration: none;
     display: inline-flex;
     align-items: center;
+    margin: 10px 10px;
+
 }
 
 .logo img {
