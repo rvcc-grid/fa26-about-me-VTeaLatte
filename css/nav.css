@@ -20,6 +20,7 @@ main {
     margin: 2vw;
 }
 
+/* ----------------------------- */
 /* navbar */
 .navbar {
     background-color: #E9EB70;
@@ -40,6 +41,7 @@ main {
     padding: 0px;
 }
 
+/* ----------------------------- */
 /* logo */
 .logo a {
     text-decoration: none;
@@ -48,21 +50,20 @@ main {
 }
 
 .logo img {
-    height: 3em;
+    height: 2em;
+    margin-right: 0.2em;
 }
 
 h1 {
     font-size: 1.2em;
 }
 
+/* ----------------------------- */
 /* navigation list */
 .navbar-links li {
     list-style: none;
     display: block;
     padding: 0.5em 0;
-    position: absolute;
-    top: 0;
-    right: 0;
 }
 
 /*  
@@ -85,49 +86,52 @@ h1 {
     transition: .2s ease-in;
 }
 
+/* ----------------------------- */
 /* hamburger menu */
-.burger-menu {
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
-    width: max-content;
+/* menu toggles */
+.nav-toggle {
     position: absolute;
-    top: 0.5em;
-    right: 0.5em;
+    margin: 0.5rem 1rem;
+    right: 0;
     z-index: 2;
     cursor: pointer;
 }
 
-.burger-menu::before, .burger-menu::after, .burger-menu input {
-    content: "";
-    width: 50px;
-    height: 8px;
-    border-radius: 999px;
-    background-color: #9e4488;
-    transform-origin: left center;
+.nav-checkbox {
+    display: none;
 }
 
-.burger-menu input {
-    appearance: none;
-    margin: 0;
-    padding: 0;
+.nav-checkbox:focus {
     outline: none;
     box-shadow: none;
 }
 
-.burger-menu input:checked {
+.nav-toggle img {
+    height: 2em;
+}
+
+.close-icon {
     display: none;
 }
 
-.burger-menu:has(input:checked)::before {
-    rotate: 45deg;
-    display: flex;
-    align-items: center;
+/* list toggle */
+.navbar-links {
+    display: none;
 }
 
-.burger-menu:has(input:checked)::after {
-    rotate: -45deg;
+.nav-checkbox:checked ~ .navbar-links {
+    display: block;
 }
+
+.nav-checkbox:checked ~ label.nav-toggle .close-icon {
+    display: block;
+}
+
+.nav-checkbox:checked ~ label.nav-toggle .menu-icon {
+    display: none;
+}
+
+/* ----------------------------- */
 /* 
 media query for non-mobile nav bar
 min-width set to width of nav elements 

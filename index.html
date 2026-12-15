@@ -17,6 +17,7 @@
 <!-- ------------------------------------ -->
 <!-- The body element is shown to the website's viewer-->
 <body>    
+    <!-- Welcome Animation -->
     <div class="loader">
         <div class="bg-base"></div>
         <img class="bg-logo" src="img/helena-logo-yellow.svg"  alt="Helena Budiharto's logo">
@@ -28,11 +29,17 @@
         <div class="bg-br"></div>
     </div>
 
+    <!-- Navigation Bar -->
     <header>
+        
+
         <nav class="navbar">
-            <input type="checkbox" name="" class="nav-checkbox">
-            <label class="burger-menu" for="menu">
-                
+            <input type="checkbox" name="checkbox" id="nav-checkbox" class="nav-checkbox">
+            <label for="nav-checkbox" class="nav-toggle"> 
+                <img src="img/nav-menu-icon.svg" alt="Toggle menu button on." class="menu-icon">
+                <img src="img/nav-close-icon.svg" alt="Toggle menu button off." class="close-icon">
+            </label>
+
             <div class="logo">
                 <a href="#hero">
                     <img src="img/helena-logo-purple.svg"  alt="Helena Budiharto's logo">
@@ -73,7 +80,7 @@
         <section id="bio">
              <div>
                 <p>I'm an international student currently studying information technology who is interested in becoming a web developer in the future, but is also open to new avenues.</p>
-                <p>I actually came from a design background, attending a vocational high school back in Indonesia. My hope is that that experience will serve me well in my career.</p>
+                <p>I actually came from a design background, attending a vocational high school back in Indonesia. My hope is that my experiences will serve me well in my career.</p>
                 <p>Though I'm still figuring things out, I hope to learn a lot from class!</p>
              </div>
         </section>
@@ -120,6 +127,11 @@
                     <p>The rabbit-hole went straight on like a tunnel for some way, and then dipped suddenly down, so suddenly that Alice had not a moment to think about stopping herself before she found herself falling down a very deep well. Either the well was very deep, or she fell very slowly, for she had plenty of time as she went down to look about her and to wonder what was going to happen next.</p>
                     <p>The Caterpillar and Alice looked at each other for some time in silence: at last the Caterpillar took the hookah out of its mouth, and addressed her in a languid, sleepy voice. 'Who are you?' said the Caterpillar. This was not an encouraging opening for a conversation. Alice replied, rather shyly, 'I—I hardly know, sir, just at present—at least I know who I was when I got up this morning, but I think I must have been changed several times since then.'</p>
                 </div>
+
+                <figure>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/rGcB4q-4zLo?si=ugdnBa5SSn-L9Jin" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <figcaption>Website welcome CSS animation.</figcaption>
+                </figure>
         </article>
 
 <!-- ------------------------------------ -->

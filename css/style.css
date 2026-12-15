@@ -11,7 +11,11 @@ h1 {
 }
 
 h2 {
-    margin: .1em;
+    color: #9e4488;
+    background-color: #E9EB70;
+    box-shadow: 10px 10px 0px rgba(0,0,0,0.3);
+    max-width: fit-content;
+    margin: 0 auto;
 }
 
 body {
@@ -44,6 +48,7 @@ body {
     background-color: #9e4488;
     position: fixed;
     left: 0;
+    top: 0;
     z-index: 99999;
 
     animation-name: disappear;
@@ -52,7 +57,7 @@ body {
     pointer-events: none;
 } 
 
-/* Load boxes */
+/* Load animated planks */
 .bg-base::after {
     content: '';
     height: 100vh;
@@ -94,7 +99,6 @@ body {
     position: fixed;
     left: 33.333vw;
     top: -999px;
-    translate: -1.2%;
     z-index: 9999;
 
     animation-name: slide-up;
@@ -146,7 +150,6 @@ body {
     position: fixed;
     left: 33.333vw;
     bottom: -999px;
-    translate: -1.2%;
     z-index: 9999;
 
     animation-name: slide-down;
@@ -171,21 +174,21 @@ body {
     animation-delay: 0.88s;
     animation-timing-function: ease-out;
     animation-fill-mode: forwards;
-}
+} 
 
 /* Load box animations */
 @keyframes slide-up {
-    0% {opacity: 100%;transform: translate(0, 0);}
+    0% {opacity: 0%;transform: translate(0, 0);}
 
     25% {opacity: 100%; transform: translate(0, 999px);}
 
     75% {opacity: 100%; transform: translate(0, 999px);}
 
-    100% {opacity: 100%; transform: translate(0, 0);}
+    100% {opacity: 0%; transform: translate(0, 0);}
 }
 
 @keyframes slide-down {
-    0% {opacity: 100%; transform: translate(0, 0);
+    0% {opacity: 0%; transform: translate(0, 0);
     }
 
     25% {opacity: 100%; transform: translate(0, -999px);
@@ -194,7 +197,7 @@ body {
     75% {opacity: 100%; transform: translate(0, -999px);
     }
 
-    100% {opacity: 100%; transform: translate(0, 0);
+    100% {opacity: 0%; transform: translate(0, 0);
     }
 }
 
@@ -259,6 +262,7 @@ header {
 
 #hero img {
     max-width: 100%;
+    height: 10em;
 }
 
 #bio {
@@ -276,9 +280,6 @@ header {
 #hobby {
     padding-top: 50px;
     padding-bottom: 50px;
-    display: flex;
-    flex-direction: column;
-    align-items: center; 
     max-width: 30em;
     margin: 0 auto;
     }
@@ -344,6 +345,12 @@ figcaption {
 
 /* ---------------------------------------- */
 /* FORM SECTION */
+#contact h2 {
+    background-color: transparent;
+    box-shadow: none;
+    color: #E9EB70;
+}
+
 form {
     max-width: 50rem;
     margin: 0 auto;
@@ -444,6 +451,7 @@ button:focus {
         max-width: 30rem;
         padding: 1rem;
         margin: 2rem auto 3rem ;
+        box-shadow: 10px 10px 0px rgba(0,0,0,0.3);
     }
 
     a {

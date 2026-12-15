@@ -4,8 +4,11 @@ This is the final project in the IDMX-255-98V Web Development I of RVCC student 
 ### **🔗Live Site**: [Helena's About Me](https://rvcc-grid.github.io/fa26-about-me-VTeaLatte/)
 
 ## 🔎 Preview 
-The Website: PATH TO WEBSITE SCREENSHOT HERE
-My Logo: LOGO PIC HERE
+### My Logo: 
+<img src="img/helena-logo-purple.png" alt="Helena's logo." height="200">
+
+### The Website: 
+PATH TO WEBSITE SCREENSHOT HERE
 
 ## 📲 Features
 - **CSS Animation**: Welcome page animation made purely with CSS, utilizing pseudoelements and CSS animation properties.
@@ -16,14 +19,14 @@ My Logo: LOGO PIC HERE
 ![Color Swatches](./img/swatch.png)
 
 **Hex and RGB Codes**:
-- #9e4488 RGB CODES HERE
-- #E9EB70
-- #291523
-- #ebc5cd
-- #ffffff
+- #291523, RGB (41, 21, 35)
+- #9e4488, RGB (158, 68, 136)
+- #ebc5cd, RGB (235, 197, 205)
+- #E9EB70, RGB (233, 235, 112)
+- #ffffff, RGB (255, 255, 255)
 
 ## 🪜 Project Structure
-- 🦸 **Hero**: First to use image tag and simple header and paragraph text.
+- 🦸 **Hero**: Uses image tags and simple header and paragraph text.
 - 🖌️ **Hobbies**: Showcases use of the html list tag.
 - 🖼️ **Gallery**: Recently made artwork.
 - 📖 **Blog**: Showcases use of a pseudoclass element.
@@ -33,6 +36,7 @@ My Logo: LOGO PIC HERE
 ## 💻 Sources and External APIs
 - **RVCC IDMX-255**: Professor Caruso and Teeters' tutorial videos and guidance.
 - **Coding2GO**: Concise and helpful Youtube videos on various CSS topics.
+- **Angela Design**: Help on making a responsive hamburger menu.
 - **Github**: Avenue for website deployment.
 - **Web3forms**: 3rd party API contact service used in contact form and directly sends messages to email. 
 
