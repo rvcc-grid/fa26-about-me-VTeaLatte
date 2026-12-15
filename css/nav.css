@@ -20,6 +20,7 @@ main {
     margin: 2vw;
 }
 
+/* ----------------------------- */
 /* navbar */
 .navbar {
     background-color: #E9EB70;
@@ -28,7 +29,8 @@ main {
     flex-direction: column;
     font-size: 1.5rem;
     margin-bottom: 1.5rem;
-    padding: .3rem;
+    padding: .1rem;
+    z-index: 99;
 }
 
 .navbar-links {
@@ -39,20 +41,24 @@ main {
     padding: 0px;
 }
 
-.logo {
-    display: flex;
+/* ----------------------------- */
+/* logo */
+.logo a {
+    text-decoration: none;
+    display: inline-flex;
     align-items: center;
 }
 
-/* logo */
 .logo img {
-    height: 4vw;
+    height: 2em;
+    margin-right: 0.2em;
 }
 
-.logo h1 {
+h1 {
     font-size: 1.2em;
 }
 
+/* ----------------------------- */
 /* navigation list */
 .navbar-links li {
     list-style: none;
@@ -80,6 +86,52 @@ main {
     transition: .2s ease-in;
 }
 
+/* ----------------------------- */
+/* hamburger menu */
+/* menu toggles */
+.nav-toggle {
+    position: absolute;
+    margin: 0.5rem 1rem;
+    right: 0;
+    z-index: 2;
+    cursor: pointer;
+}
+
+.nav-checkbox {
+    display: none;
+}
+
+.nav-checkbox:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.nav-toggle img {
+    height: 2em;
+}
+
+.close-icon {
+    display: none;
+}
+
+/* list toggle */
+.navbar-links {
+    display: none;
+}
+
+.nav-checkbox:checked ~ .navbar-links {
+    display: block;
+}
+
+.nav-checkbox:checked ~ label.nav-toggle .close-icon {
+    display: block;
+}
+
+.nav-checkbox:checked ~ label.nav-toggle .menu-icon {
+    display: none;
+}
+
+/* ----------------------------- */
 /* 
 media query for non-mobile nav bar
 min-width set to width of nav elements 
@@ -89,7 +141,12 @@ such that no text wraps
     .navbar {
         display: flex;
         flex-direction: row;
-        justify-content: space-between;
+        justify-content: space-between;        
+    }
+
+    .logo a {
+        display: inline-flex;
+        align-items: center;
     }
 
     .navbar-links ul {
@@ -98,8 +155,21 @@ such that no text wraps
         font-size: 1.2rem;
     }
 
+    .navbar-links li {
+        position: unset;
+    }
+
     header {
-        position: sticky;
+        position: fixed;
         top: 0;
+    }
+
+    /* hamburger menu off */
+    .nav-toggle {
+        display: none;
+    }
+
+    .navbar-links {
+        display: block;
     }
 }

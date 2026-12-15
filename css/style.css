@@ -11,7 +11,11 @@ h1 {
 }
 
 h2 {
-    margin: .1em;
+    color: #9e4488;
+    background-color: #E9EB70;
+    box-shadow: 10px 10px 0px rgba(0,0,0,0.3);
+    max-width: fit-content;
+    margin: 0 auto;
 }
 
 body {
@@ -20,6 +24,188 @@ body {
     font-size: 20px;
     color: #fff;
     text-align: center;
+}
+
+/* LOAD ANIMATION */
+/* Load logo */
+.bg-logo {
+    position: fixed;
+    top: 50%;
+    bottom: 50%;
+    translate: -50% -50%;
+    z-index: 99999;
+
+    animation-name: disappear;
+    animation-duration: 1.5s;
+    animation-fill-mode: forwards;
+    pointer-events: none;
+}
+.bg-base::before {
+    content: '';
+    height: 100vh;
+    width: 100%;
+    background-color: #9e4488;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 99999;
+
+    animation-name: disappear;
+    animation-duration: 1.9s;
+    animation-fill-mode: forwards;
+    pointer-events: none;
+} 
+
+/* Load animated planks */
+.bg-base::after {
+    content: '';
+    height: 100vh;
+    width: 100%;
+    background-color: #9e4488;
+    position: fixed;
+    left: 0;
+    z-index: 999;
+
+    animation-name: disappear;
+    animation-duration: 0.5s;
+    animation-delay: 1.2s;
+    animation-fill-mode: forwards;
+    pointer-events: none;
+}
+
+.bg-tl::before {
+    content: '';
+    height: 50vh;
+    width: 33.3333%;
+    background-color: #E9EB70;
+    position: fixed;
+    left: 0;
+    top: -999px;
+    z-index: 9999;
+
+    animation-name: slide-up;
+    animation-duration: 1s;
+    animation-delay: 0.88s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+.bg-tm::before {
+    content: '';
+    height: 50vh;
+    width: 33.333%;
+    background-color: #fff;
+    position: fixed;
+    left: 33.333vw;
+    top: -999px;
+    z-index: 9999;
+
+    animation-name: slide-up;
+    animation-duration: 1.05s;
+    animation-delay: 0.88s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+.bg-tr::before {
+    content: '';
+    height: 50vh;
+    width: 33.333%;
+    background-color: #E9EB70;
+    position: fixed;
+    right: 0;
+    top: -999px;
+    z-index: 9999;
+
+    animation-name: slide-up;
+    animation-duration: 1s;
+    animation-delay: 0.88s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+.bg-bl::before {
+    content: '';
+    height: 50vh;
+    width: 33.333%;
+    background-color: #ebc5cd;
+    position: fixed;
+    left: 0;
+    bottom: -999px;
+    z-index: 9999;
+
+    animation-name: slide-down;
+    animation-duration: 1.05s;
+    animation-delay: 0.88s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+.bg-bm::before {
+    content: '';
+    height: 50vh;
+    width: 33.333%;
+    background-color: #E9EB70;
+    position: fixed;
+    left: 33.333vw;
+    bottom: -999px;
+    z-index: 9999;
+
+    animation-name: slide-down;
+    animation-duration: 1s;
+    animation-delay: 0.88s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+}
+
+.bg-br::before {
+    content: '';
+    height: 50vh;
+    width: 33.333%;
+    background-color: #ebc5cd;
+    position: fixed;
+    right: 0;
+    bottom: -999px;
+    z-index: 9999;
+
+    animation-name: slide-down;
+    animation-duration: 1.05s;
+    animation-delay: 0.88s;
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards;
+} 
+
+/* Load box animations */
+@keyframes slide-up {
+    0% {opacity: 0%;transform: translate(0, 0);}
+
+    25% {opacity: 100%; transform: translate(0, 999px);}
+
+    75% {opacity: 100%; transform: translate(0, 999px);}
+
+    100% {opacity: 0%; transform: translate(0, 0);}
+}
+
+@keyframes slide-down {
+    0% {opacity: 0%; transform: translate(0, 0);
+    }
+
+    25% {opacity: 100%; transform: translate(0, -999px);
+    }
+
+    75% {opacity: 100%; transform: translate(0, -999px);
+    }
+
+    100% {opacity: 0%; transform: translate(0, 0);
+    }
+}
+
+@keyframes disappear {
+    0% {opacity: 100%;}
+
+    50% {opacity: 100%;}
+
+    100% {opacity: 0%;} 
 }
 
 /* ---------------------------------------- */
@@ -63,8 +249,19 @@ header {
     padding: 20px;
 }
 
+.intro {
+    background-color: #E9EB70;
+    color: #9e4488;
+    font-size: 1.3em;
+    box-shadow: 10px 10px 0px rgba(0,0,0,0.3);
+    max-width: max-content;
+    padding: 0.5em;
+    margin: 1em auto;
+}
+
 #hero img {
     max-width: 100%;
+    height: 10em;
 }
 
 #bio {
@@ -82,9 +279,8 @@ header {
 #hobby {
     padding-top: 50px;
     padding-bottom: 50px;
-    display: flex;
-    flex-direction: column;
-    align-items: center; 
+    max-width: 30em;
+    margin: 0 auto;
     }
 
 /* ---------------------------------------- */
@@ -92,13 +288,14 @@ header {
 #gallery img {
     max-width: 100%;
     display: block;
-    margin: 0 auto;
     border: 3px solid #ebc5cd;
     border-radius: 2rem;
 }
 
 #gallery {
     padding-bottom: 50px;
+    max-width: 100em;
+    margin: 0 auto;
 }
 
 figcaption {
@@ -108,17 +305,22 @@ figcaption {
 
 /* ---------------------------------------- */
 /*ARTICLE SECTION*/
-#blog {
+#lit {
     padding-bottom: 50px;
     text-align: left;
 }
 
-#blog div {
+#lit div {
     max-width: 50rem;
     margin: 0 auto;
 }
 
-#blog div p:nth-child(3n+1)::first-letter {
+#lit img {
+    max-width: 100%;
+    width: 20em;
+}
+
+#lit div p:nth-child(1)::first-letter {
     color: #ebc5cd;
     float: left;
     font-size: 5rem;
@@ -126,6 +328,34 @@ figcaption {
     padding: .25rem;
     line-height: 0.65;
     margin: 0.1em 0.1em 0.1rem;
+}
+
+#lit .num-list {
+    color: #ebc5cd;
+    float: left;
+    font-size: 3rem;
+    font-weight: 900;
+    padding: .25rem;
+    line-height: 0.65;
+    margin: 0.1em 0.1em 0.1rem;
+}
+
+#lit .num-list-3 {
+    color: #ebc5cd;
+    float: none;
+    font-size: 3rem;
+    font-weight: 900;
+    padding: .25rem;
+    line-height: 0.65;
+    margin: 0.1em 0.1em 0.1rem;
+}
+#anim-demo {
+    display: flex;
+    align-items: center;
+    aspect-ratio: 19/6;
+    max-width: 100%;
+    border: 3px solid #ebc5cd;
+    border-radius: 2rem;
 }
 
 /* ---------------------------------------- */
@@ -139,7 +369,7 @@ figcaption {
 #myVideo {
     display: flex;
     align-items: center;
-    aspect-ratio: 1/1;
+    aspect-ratio: 19/6;
     max-width: 100%;
     border: 3px solid #ebc5cd;
     border-radius: 2rem;
@@ -147,6 +377,12 @@ figcaption {
 
 /* ---------------------------------------- */
 /* FORM SECTION */
+#contact h2 {
+    background-color: transparent;
+    box-shadow: none;
+    color: #E9EB70;
+}
+
 form {
     max-width: 50rem;
     margin: 0 auto;
@@ -175,7 +411,7 @@ label {
 }
 
 /* input boxes */
-.name, .email, .phone{
+.name, .email, .phone, .phone-type{
     padding: .5em;  
     font-family: "Atkinson Hyperlegible";
     box-sizing: border-box;
@@ -221,6 +457,7 @@ fieldset button[type="submit"] {
     font-family: "Atkinson Hyperlegible";
     color: #291523;
     font-size: .9em;
+    cursor: pointer;
 }
 
 button:focus {
@@ -246,6 +483,7 @@ button:focus {
         max-width: 30rem;
         padding: 1rem;
         margin: 2rem auto 3rem ;
+        box-shadow: 10px 10px 0px rgba(0,0,0,0.3);
     }
 
     a {
@@ -275,6 +513,13 @@ footer {
     color: #ebc5cd;
 }
 
+footer img {
+    display: block;
+    margin: 0.5em auto;
+    height: 3em;
+    cursor: pointer;
+}
+
 /* ---------------------------------------- */
 /* Medium Screen Size */
 @media screen and (min-width: 60em) {
@@ -294,12 +539,6 @@ footer {
         justify-content: center;
         align-items: center;
         font-size: 1.8rem;
-    }
-
-    #blog div {
-        display: flex;
-        columns: 2rem;
-        gap: 1em;
     }
 
     /* form */
